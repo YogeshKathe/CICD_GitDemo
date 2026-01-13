@@ -31,7 +31,7 @@ jobs:
 
       # Build with correct base-href (repo name)
       - name: Build Angular App
-        run: npm run build -- --base-href /angular21app/
+        run: npm run build -- --base-href /CICD_GitDemo/
 
       # 🔥 IMPORTANT FIX HERE
       - name: Upload Pages Artifact
